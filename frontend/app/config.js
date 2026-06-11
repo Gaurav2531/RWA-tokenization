@@ -1,0 +1,47 @@
+export const CONTRACT_ADDRESSES = {
+  MockPriceFeed: "0x4dB858284E678c1417E6314c8A2Ed47281fE6D5e",
+  RWAToken: "0x48dFbc06d0f0c49d833538bB5990317714423aEb",
+};
+
+export const RWA_TOKEN_ABI = [
+  "function name() view returns (string)",
+  "function symbol() view returns (string)",
+  "function totalSupply() view returns (uint256)",
+  "function balanceOf(address) view returns (uint256)",
+  "function whitelist(address) view returns (bool)",
+  "function frozen(address) view returns (bool)",
+  "function totalReserve() view returns (uint256)",
+  "function totalRedemptions() view returns (uint256)",
+  "function totalWhitelisted() view returns (uint256)",
+  "function assetType() view returns (string)",
+  "function assetURI() view returns (string)",
+  "function paused() view returns (bool)",
+  "function owner() view returns (address)",
+  "function getAssetPrice() view returns (int256)",
+  "function getTokenInfo() view returns (string,string,uint256,uint256,uint256,uint256,int256,bool)",
+  "function getUserInfo(address) view returns (bool,bool,uint256)",
+  "function addToWhitelist(address)",
+  "function removeFromWhitelist(address)",
+  "function batchWhitelist(address[])",
+  "function freezeAccount(address)",
+  "function unfreezeAccount(address)",
+  "function mint(address,uint256)",
+  "function redeem(uint256)",
+  "function forcedTransfer(address,address,uint256)",
+  "function transfer(address,uint256) returns (bool)",
+  "function updateReserve(uint256)",
+  "function pause()",
+  "function unpause()",
+  "event Whitelisted(address indexed)",
+  "event AccountFrozen(address indexed)",
+  "event RedemptionRequested(address indexed,uint256,uint256)",
+  "event ForcedTransfer(address indexed,address indexed,uint256)",
+];
+
+export const BSC_TESTNET = {
+  chainId: "0x61",
+  chainName: "BNB Smart Chain Testnet",
+  nativeCurrency: { name: "BNB", symbol: "BNB", decimals: 18 },
+  rpcUrls: ["https://data-seed-prebsc-1-s1.binance.org:8545/"],
+  blockExplorerUrls: ["https://testnet.bscscan.com"],
+};

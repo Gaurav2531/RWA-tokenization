@@ -1,0 +1,9 @@
+node_modules
+frontend/node_modules
+.env
+artifacts
+cache
+coverage
+deployed-addresses.json
+frontend/.next
+
